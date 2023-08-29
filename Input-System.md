@@ -1,1 +1,0 @@
-Quickly configure all input methods in the game by corresponding input mapping groups with input keys.
