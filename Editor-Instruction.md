@@ -10,7 +10,7 @@ Jump represents the operation mapping name
 
 \+ Clicking the button will add a mapping key to the mapping
 
-\× Clicking the button will delete the mapping
+× Clicking the button will delete the mapping
 
 There are two mapping keys, SPACE and GamepadTouch1
 
