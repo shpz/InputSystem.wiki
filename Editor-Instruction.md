@@ -2,7 +2,7 @@ Used to configure the mapping of physical keys related to the input system.
 
 ## Action Mapping
 
-![Image description](https://foruda.gitee.com/images/1693295292523379737/3587d2cf_2657270.png "Screenshot")
+![image](https://github.com/shpz/InputSystem/assets/23391532/d69fdada-dd70-4255-9bc9-58871d7fe14e)
 
 Clicking the + button next to the title will add a new operation mapping in the operation mapping section.
 
@@ -17,7 +17,7 @@ When users press these key mappings, it triggers the action bound to this operat
 
 ## Axis Mapping
 
-![Image description](https://foruda.gitee.com/images/1693295647061309183/57f86605_2657270.png "Screenshot")
+![image](https://github.com/shpz/InputSystem/assets/23391532/92db1559-dbee-4da2-8257-103305c5f85c)
 
 Clicking on + button next to title will add a new axis mapping in axis mappings section.
 
@@ -32,20 +32,17 @@ The key bindings KEY_D and KEY_A have scaling values 1 and -1 respectively. When
 
 ## Mobile Platform
 
-![Image description](https://foruda.gitee.com/images/1693310495602818918/c5771e91_2657270.png "Screenshot")
+![image](https://github.com/shpz/InputSystem/assets/23391532/30fd3000-40a7-4599-89cb-4e6cef165ea2)
 
-Checkmark Fixed Touch Interface option if you want touch interface always displayed during gameplay. Otherwise, it depends on whether touch is supported by platform or not.
+Always Show Touch option if you want touch interface always displayed during gameplay. Otherwise, it depends on whether touch is supported by platform or not.
+
 Default Touch Interface allows users to configure joystick and buttons mappings for touch interface as well as customize its appearance within prefab settings.
 
 
 ## Runtime
 
-![Image description](https://foruda.gitee.com/images/1693310578371590319/2952e2fa_2657270.png "Screenshot")
+![image](https://github.com/shpz/InputSystem/assets/23391532/ac7bd8bf-9837-45be-99e3-e832f7dbcdc4)
 
-Runtime Source Code Directory, relative to assets. Choose the directory where you want to store your source code.
+Runtime Source Directory, relative to assets. Choose the directory where you want to store your source code.
 
 Runtime Asset Directory, relative to assets/resources. Choose the directory where you want to store your assets.
-
-**For some reason, here you need to manually select the project**
-
-![Image description](https://foruda.gitee.com/images/1693315429001875139/9fb7f6a4_2657270.png "Screenshot")
