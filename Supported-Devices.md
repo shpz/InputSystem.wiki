@@ -1,12 +1,9 @@
-- × Indicates that the platform is not supported at runtime
-
-- √ indicates that the runtime fully supports the platform
-
+- × indicates that the platform is not supported at runtime
+- √ indicates full support for the platform at runtime
 ---
- 
 | Device | Support |
 |------|------|
 | Keyboard | √ |
 | Mouse | √ |
 | Virtual Joystick | √ |
-| Gamepad | Support planned |
+| Gamepad | In progress
