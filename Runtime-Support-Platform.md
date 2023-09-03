@@ -1,13 +1,12 @@
-- "-" indicates that the operating system does not support the platform.
-- "×" indicates that the platform is not supported at runtime.
-- "√" indicates full support for the platform at runtime.
-
-**Platforms that are not listed have not been tested, and the runtime code does not use platform-specific APIs. In theory, they should be supported.**
-
+- \- represents that the operating system does not support the platform.
+- × represents that the platform is not supported at runtime.
+- √ represents full support for the platform at runtime.
+**Platforms that are not listed have not been tested, but theoretically they should be supported as the runtime code does not use any platform-specific APIs.**
 ---
-
-|      Platform\System     | Android | iOS | Windows | MacOS |
+| Platform\System | Android | iOS | Windows | MacOS |
 |------------|---------|-----|---------|-------|
-| WeChat Mini Game      | √       | √   | √       | -     |
-| Edge       | √       | √   | √       | √     |
-| Chrome     
+| WeChat Mini Game | √ | √ | √ | - |
+| Edge | √ | √ | √ | √ |
+| Chrome | √ | √ | √ | √ |
+| iOS App     | -       | √   | -       | -     |
+| Android App | √       | -   | -       | -     |
