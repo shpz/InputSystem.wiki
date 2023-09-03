@@ -1,4 +1,10 @@
+## Editor Introduction
+
 Used to configure the mapping of physical keys related to the input system.
+
+Click **Menu Bar -> Panel -> Input System** to open.
+
+![image](https://github.com/shpz/InputSystem/assets/23391532/49a952b2-04e7-4fcd-8f22-72fd8e71f904)
 
 ## Action Mapping
 
