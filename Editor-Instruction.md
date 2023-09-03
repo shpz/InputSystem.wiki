@@ -1,6 +1,6 @@
 Used to configure the mapping of physical keys related to the input system.
 
-## Operation Mapping
+## Action Mapping
 
 ![Image description](https://foruda.gitee.com/images/1693295292523379737/3587d2cf_2657270.png "Screenshot")
 
