@@ -1,4 +1,4 @@
-The following functions are provided to the outside, with usage examples in the sample project.
+The following functions are provided to the outside, with usage examples in the [https://github.com/shpz/InputSystem/tree/master/Example](Example Project).
 
 ``` typescript
 /**
